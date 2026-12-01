@@ -92,3 +92,4 @@
 - seed note 98
 - seed note 99
 - seed note 100
+- 2026-12-01: note 87586
