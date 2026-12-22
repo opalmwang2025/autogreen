@@ -38,7 +38,6 @@
 - seed note 42
 - seed note 44
 - seed note 45
-- seed note 47
 - seed note 48
 - seed note 49
 - seed note 51
