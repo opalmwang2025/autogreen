@@ -18,7 +18,6 @@
 - seed note 19
 - seed note 21
 - seed note 22
-- seed note 23
 - seed note 24
 - seed note 25
 - seed note 26
